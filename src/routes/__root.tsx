@@ -17,11 +17,35 @@ export const Route = createRootRoute({
       {
         title: 'SNM - WhiteBoard 0.1',
       },
+      {
+        name: 'apple-mobile-web-app-title',
+        content: 'SNM',
+      },
     ],
     links: [
       {
         rel: 'icon',
-        href: 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22/%3E',
+        type: 'image/png',
+        href: '/favicon-96x96.png',
+        sizes: '96x96',
+      },
+      {
+        rel: 'icon',
+        type: 'image/svg+xml',
+        href: '/favicon.svg',
+      },
+      {
+        rel: 'shortcut icon',
+        href: '/favicon.ico',
+      },
+      {
+        rel: 'apple-touch-icon',
+        sizes: '180x180',
+        href: '/apple-touch-icon.png',
+      },
+      {
+        rel: 'manifest',
+        href: '/site.webmanifest',
       },
       {
         rel: 'stylesheet',
